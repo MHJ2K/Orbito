@@ -63,6 +63,11 @@ export interface TranslationDictionary {
     loadErrorTitle: string;
     loadErrorDescription: string;
   };
+  notFound: {
+    title: string;
+    description: string;
+    action: string;
+  };
   dateTimePicker: {
     selectDate: string;
     selectTime: string;

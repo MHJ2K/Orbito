@@ -42,9 +42,9 @@ export function MobileNav() {
 
   const primaryTabs = PRIMARY_NAV_ITEMS.filter((item) => item.mobilePrimary);
   const secondaryItems = PRIMARY_NAV_ITEMS.filter((item) => !item.mobilePrimary);
-  const isSecondaryActive = secondaryItems.some((item) =>
-    isNavItemActive(pathname, item.href)
-  );
+  const isSecondaryActive =
+    isHydrated &&
+    secondaryItems.some((item) => isNavItemActive(pathname, item.href));
 
   const isDark = isHydrated && resolvedTheme === "dark";
 
@@ -93,7 +93,7 @@ export function MobileNav() {
           className="pointer-events-auto mx-auto grid h-[66px] max-w-md grid-cols-5 items-center gap-0.5 rounded-[22px] border border-border/80 bg-surface/92 px-1.5 shadow-lift backdrop-blur-xl"
         >
           {primaryTabs.map((item) => {
-            const active = isNavItemActive(pathname, item.href);
+            const active = isHydrated && isNavItemActive(pathname, item.href);
             const Icon = item.icon;
             return (
               <Link

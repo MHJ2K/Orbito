@@ -135,7 +135,9 @@ export function Sidebar() {
   );
 
   const renderNavLink = (item: NavItemConfig): ReactNode => {
-    const active = isNavItemActive(pathname, item.href);
+    // Wait for hydration: the static 404 fallback is served for URLs whose
+    // active item cannot be known when its HTML is prerendered.
+    const active = isHydrated && isNavItemActive(pathname, item.href);
     const Icon = item.icon;
     const label = t.nav[item.id];
 

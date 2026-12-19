@@ -55,6 +55,12 @@ export const enDictionary: TranslationDictionary = {
     loadErrorDescription:
       "Browser storage did not respond. Your saved records were not changed.",
   },
+  notFound: {
+    title: "Page not found",
+    description:
+      "This page does not exist. Head back to your workspace to pick up where you left off.",
+    action: "Go to overview",
+  },
   dateTimePicker: {
     selectDate: "Select date",
     selectTime: "Select time",

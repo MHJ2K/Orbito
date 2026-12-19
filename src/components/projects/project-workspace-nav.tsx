@@ -17,15 +17,17 @@ export function ProjectWorkspaceNav({ projectId }: ProjectWorkspaceNavProps) {
 
   const overviewHref = `/projects/${projectId}`;
   const boardHref = `/projects/${projectId}/board`;
+  // `trailingSlash: true` (GitHub Pages export) makes usePathname() end in "/".
+  const currentPath = pathname.replace(/\/+$/, "") || "/";
   const isBoard =
-    pathname === boardHref || pathname.startsWith(`${boardHref}/`);
+    currentPath === boardHref || currentPath.startsWith(`${boardHref}/`);
 
   const items = [
     {
       href: overviewHref,
       label: t.nav.overview,
       icon: LayoutDashboard,
-      active: !isBoard && pathname === overviewHref,
+      active: !isBoard && currentPath === overviewHref,
     },
     {
       href: boardHref,

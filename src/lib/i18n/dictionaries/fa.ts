@@ -55,6 +55,12 @@ export const faDictionary: TranslationDictionary = {
     loadErrorDescription:
       "حافظه مرورگر پاسخ نداد. رکوردهای ذخیره‌شده شما تغییری نکرده‌اند.",
   },
+  notFound: {
+    title: "صفحه پیدا نشد",
+    description:
+      "این صفحه وجود ندارد. به فضای کاری خود برگردید و از همان‌جا ادامه دهید.",
+    action: "رفتن به نمای کلی",
+  },
   dateTimePicker: {
     selectDate: "انتخاب تاریخ",
     selectTime: "انتخاب ساعت",
