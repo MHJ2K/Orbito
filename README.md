@@ -29,7 +29,7 @@ npm run test:e2e
 ```
 
 **Deploy to GitHub Pages**
-- Pushing to `main` runs `.github/workflows/deploy-pages.yml`, which builds a static export and publishes it to https://alih2k.github.io/Orbito/.
+- Pushing to `main` runs `.github/workflows/deploy-pages.yml`, which builds a static export and publishes it to https://mhj2k.github.io/Orbito/.
 - One-time setup: in the repository, open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
 - To build the static export locally, run `npm run build:pages`. It writes to `out/` using `/Orbito` as the base path; set `NEXT_PUBLIC_BASE_PATH` to override the base path (for example, an empty value for a custom domain).
 
@@ -66,6 +66,6 @@ npm run test:e2e
 ```
 
 **استقرار در GitHub Pages**
-- با هر push به شاخه `main`، گردش‌کار `.github/workflows/deploy-pages.yml` خروجی ایستا را می‌سازد و در https://alih2k.github.io/Orbito/ منتشر می‌کند.
+- با هر push به شاخه `main`، گردش‌کار `.github/workflows/deploy-pages.yml` خروجی ایستا را می‌سازد و در https://mhj2k.github.io/Orbito/ منتشر می‌کند.
 - تنظیم یک‌باره: در مخزن به **Settings → Pages → Build and deployment** بروید و **Source** را روی **GitHub Actions** قرار دهید.
 - برای ساخت محلی خروجی ایستا، `npm run build:pages` را اجرا کنید. خروجی در پوشه `out/` با مسیر پایه `/Orbito` ساخته می‌شود؛ برای تغییر مسیر پایه (مثلاً مقدار خالی برای دامنه اختصاصی) `NEXT_PUBLIC_BASE_PATH` را تنظیم کنید.
